@@ -61,6 +61,8 @@ brew "cocoapods"
 brew "watchman"
 
 # --- Infrastructure ---
+# Command-line interface for Scaleway
+brew "scw"
 # Terraform
 brew "hashicorp/tap/terraform"
 
