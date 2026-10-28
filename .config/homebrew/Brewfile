@@ -61,6 +61,8 @@ brew "cocoapods"
 brew "watchman"
 
 # --- Infrastructure ---
+# Official Amazon AWS command-line interface
+brew "awscli"
 # Command-line interface for Scaleway
 brew "scw"
 # Terraform
