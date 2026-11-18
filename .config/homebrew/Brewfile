@@ -73,6 +73,8 @@ brew "hashicorp/tap/terraform"
 cask "android-studio"
 # Anthropic's official Claude AI desktop app
 cask "claude"
+# Cloudflare 1.1.1.1 DNS resolver and WARP client
+cask "cloudflare-warp"
 # UI toolkit for building applications for mobile, web and desktop
 cask "flutter"
 # Terminal emulator that uses platform-native UI and GPU acceleration
