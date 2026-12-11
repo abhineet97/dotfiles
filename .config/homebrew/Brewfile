@@ -75,6 +75,8 @@ cask "android-studio"
 cask "claude"
 # Cloudflare 1.1.1.1 DNS resolver and WARP client
 cask "cloudflare-warp"
+# Voice and text chat software
+cask "discord"
 # UI toolkit for building applications for mobile, web and desktop
 cask "flutter"
 # Terminal emulator that uses platform-native UI and GPU acceleration
