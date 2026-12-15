@@ -99,6 +99,8 @@ cask "obs"
 cask "obsidian"
 # Replacement for Docker Desktop
 cask "orbstack"
+# Command-line utility to interact with Sentry
+cask "sentry-cli"
 # Screenshot measurement and annotation tool
 cask "shottr"
 # Video game digital distribution service
