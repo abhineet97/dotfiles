@@ -25,6 +25,8 @@ brew "opencode"
 brew "poppler"
 # Search tool like grep and The Silver Searcher
 brew "ripgrep"
+# Postgres development platform
+brew "supabase"
 # Display directories as trees (with optional color/HTML output)
 brew "tree"
 # Markup-based typesetting system
