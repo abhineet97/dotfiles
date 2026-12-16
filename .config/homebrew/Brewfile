@@ -3,6 +3,8 @@ tap "hashicorp/tap", trusted: true
 # --- CLI tools ---
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
+# Incredibly fast JavaScript runtime, bundler, test runner, and package manager
+brew "bun"
 # Command-line EPUB reader
 brew "epr"
 # Command-line tool to interact with exercism.io
