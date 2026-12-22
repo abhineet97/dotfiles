@@ -113,6 +113,7 @@ cask "steam"
 cask "tailscale-app"
 
 # --- Mac App Store ---
+mas "Amphetamine", id: 937984704
 mas "Bumpr", id: 1166066070
 mas "DaisyDisk", id: 411643860
 mas "Developer", id: 640199958
