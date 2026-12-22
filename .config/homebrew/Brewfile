@@ -5,6 +5,8 @@ tap "hashicorp/tap", trusted: true
 brew "bat"
 # Incredibly fast JavaScript runtime, bundler, test runner, and package manager
 brew "bun"
+# Secure runtime for JavaScript and TypeScript
+brew "deno"
 # Command-line EPUB reader
 brew "epr"
 # Command-line tool to interact with exercism.io
