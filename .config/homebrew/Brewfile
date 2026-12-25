@@ -1,6 +1,15 @@
 tap "hashicorp/tap", trusted: true
 
 # --- CLI tools ---
+# Arduino command-line interface (postinstall adds Espressif's ESP32 core)
+brew "arduino-cli", postinstall: <<~SH
+  cli="#{HOMEBREW_PREFIX}/bin/arduino-cli"
+  url="https://espressif.github.io/arduino-esp32/package_esp32_index.json"
+  "$cli" core list | grep -q "^esp32:esp32 " ||
+    { "$cli" config add board_manager.additional_urls "$url" &&
+      "$cli" core update-index &&
+      "$cli" core install esp32:esp32; }
+SH
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
 # Incredibly fast JavaScript runtime, bundler, test runner, and package manager
